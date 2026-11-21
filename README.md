@@ -81,8 +81,8 @@ Old ID in brackets.
 - `Hammer T1` (TKC_09_Mk1)
 - `Anvil T2` (TKC_10_Mk1)
 - `Lance S1` (SHR_11_Mk1)
-- `Thumper M1 (SG)` (new, no old ID)
-- `Hornet T2` (new, no old ID)
+- `Thumper M1 (SG)`
+- `Hornet T2`
 
 
 #### Finished
@@ -96,11 +96,12 @@ Old ID in brackets.
 - `Hornet T1`
 - `Anvil T1`
 - `Rattler S1 (SG)`
+- `Thumper M1 (SG)`
+- `Hornet T2`
 
 
 #### Non-Functional
-- `Thumper M1 (SG)` - Model only
-- `Hornet T2` - Untested in game; borrows Hornet T1's firing sound
+
 
 
 #### Not Started
