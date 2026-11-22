@@ -24,7 +24,8 @@ namespace Scripts
                 MW_Anvil_T2,
                 MW_Lance_S1,
                 MW_Thumper_M1_SG,
-                MW_Hammer_L1
+                MW_Hammer_L1,
+                MW_Hammer_M1
             );
 
 

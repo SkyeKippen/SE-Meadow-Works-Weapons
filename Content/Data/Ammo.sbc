@@ -232,5 +232,28 @@
             </ProjectileProperties>
         </Ammo>
 
+        <Ammo xsi:type="MyObjectBuilder_ProjectileAmmoDefinition">
+            <Id>
+                <TypeId>AmmoDefinition</TypeId>
+                <SubtypeId>MW_Hammer_M1_Ammo</SubtypeId>
+            </Id>
+            <BasicProperties>
+                <DesiredSpeed>1000</DesiredSpeed>
+                <SpeedVariance>0</SpeedVariance>
+                <MaxTrajectory>3000</MaxTrajectory>
+                <BackkickForce>8000</BackkickForce>
+                <PhysicalMaterial>GunAutocannonBullet</PhysicalMaterial>
+                <ExplosiveDamageMultiplier>1</ExplosiveDamageMultiplier>
+                <DeathMessage>CauseOfDeath_HeavyWeapons</DeathMessage>
+            </BasicProperties>
+            <ProjectileProperties>
+                <ProjectileTrailScale>1</ProjectileTrailScale>
+                <ProjectileHitImpulse>20</ProjectileHitImpulse>
+                <ProjectileMassDamage>3000</ProjectileMassDamage>
+                <ProjectileHealthDamage>200</ProjectileHealthDamage>
+                <HeadShot>true</HeadShot>
+            </ProjectileProperties>
+        </Ammo>
+
     </Ammos>
 </Definitions>

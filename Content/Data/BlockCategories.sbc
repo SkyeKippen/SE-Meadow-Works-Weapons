@@ -27,6 +27,7 @@
                 <string>ConveyorSorter/MW_Anvil_S2</string>
                 <string>ConveyorSorter/MW_Thumper_M1_SG</string>
                 <string>ConveyorSorter/MW_Hammer_L1</string>
+                <string>ConveyorSorter/MW_Hammer_M1</string>
             </ItemIds>
         </Category>
 

@@ -14,6 +14,7 @@
         <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Anvil_S2_AmmoBP" />
         <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Thumper_M1_SG_AmmoBP" />
         <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Hammer_L1_AmmoBP" />
+        <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Hammer_M1_AmmoBP" />
 
     </BlueprintClassEntries>
     
@@ -184,6 +185,23 @@
                 <Item Amount="120" TypeId="Ingot" SubtypeId="Magnesium" />
             </Prerequisites>
             <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Hammer_L1_AmmoMag" />
+            <BaseProductionTimeInSeconds>40</BaseProductionTimeInSeconds>
+        </Blueprint>
+
+        <Blueprint>
+            <Id>
+                <TypeId>BlueprintDefinition</TypeId>
+                <SubtypeId>MW_Hammer_M1_AmmoBP</SubtypeId>
+            </Id>
+            <DisplayName>Hammer M1 Shell</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Hammer_M1_Ammo.dds</Icon>
+            <Prerequisites>
+                <Item Amount="200" TypeId="Ingot" SubtypeId="Iron" />
+                <Item Amount="60" TypeId="Ingot" SubtypeId="Nickel" />
+                <Item Amount="20" TypeId="Ingot" SubtypeId="Cobalt" />
+                <Item Amount="120" TypeId="Ingot" SubtypeId="Magnesium" />
+            </Prerequisites>
+            <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Hammer_M1_AmmoMag" />
             <BaseProductionTimeInSeconds>40</BaseProductionTimeInSeconds>
         </Blueprint>
 

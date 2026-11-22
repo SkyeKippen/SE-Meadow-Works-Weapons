@@ -43,15 +43,15 @@ C - Capital (Anything larger)\
 W - Super Weapon (Special)
 
 ### Tallies (Existing Weapons Only)
-LG: 11\
+LG: 12\
 SG: 2
 
-Kinetic: 9\
+Kinetic: 10\
 Energy: 3\
 Hybrid: 1\
 EWAR: 0
 
-Cannon: 6\
+Cannon: 7\
 Laser: 2\
 Repeater/Autocannon: 1\
 Railgun: 1\
@@ -61,7 +61,7 @@ Bomb/Mortar: 1
 
 Tiny: 7\
 Small: 4\
-Medium: 2\
+Medium: 3\
 Large: 0\
 X-Large: 0\
 Capital: 0\
@@ -83,6 +83,7 @@ Old ID in brackets.
 - `Lance S1` (SHR_11_Mk1)
 - `Thumper M1 (SG)`
 - `Hornet T2`
+- `Hammer M1`
 
 
 #### Finished
@@ -124,3 +125,4 @@ Old ID in brackets.
 - `Lance S1` - Small Hybrid Railgun - Turret - Charged railgun turret firing a heavy sabot round.
 - `Thumper M1 (SG)` - Medium Kinetic Bomb Launcher (SG) - Fixed - Forward-facing mortar-style chute that lobs unguided "dumb" bombs. Large conveyor port on the back.
 - `Hornet T2` - Tiny Kinetic Missile - Fixed - 6-tube version of the Hornet T1 micro missile launcher.
+- `Hammer M1` - Medium Kinetic Cannon - Turret - Medium artillery turret; a 5x5 Hammer with one long barrel on each elevating arm.
