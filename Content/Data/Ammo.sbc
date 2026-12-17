@@ -5,7 +5,7 @@
         <Ammo xsi:type="MyObjectBuilder_ProjectileAmmoDefinition">
             <Id>
                 <TypeId>AmmoDefinition</TypeId>
-                <SubtypeId>MW_Anvil_S1_Ammo</SubtypeId>
+                <SubtypeId>MW_Anvil_SCan_G1_E1_Ammo</SubtypeId>
             </Id>
             <BasicProperties>
                 <DesiredSpeed>800</DesiredSpeed>
@@ -28,7 +28,7 @@
         <Ammo xsi:type="MyObjectBuilder_ProjectileAmmoDefinition">
             <Id>
                 <TypeId>AmmoDefinition</TypeId>
-                <SubtypeId>MW_Hornet_T1_Ammo</SubtypeId>
+                <SubtypeId>MW_Hornet_TMsl_G1_E1_Ammo</SubtypeId>
             </Id>
             <BasicProperties>
                 <DesiredSpeed>800</DesiredSpeed>
@@ -51,7 +51,7 @@
         <Ammo xsi:type="MyObjectBuilder_ProjectileAmmoDefinition">
             <Id>
                 <TypeId>AmmoDefinition</TypeId>
-                <SubtypeId>MW_Hornet_T2_Ammo</SubtypeId>
+                <SubtypeId>MW_Hornet_TMsl_G2_E1_Ammo</SubtypeId>
             </Id>
             <BasicProperties>
                 <DesiredSpeed>800</DesiredSpeed>
@@ -74,7 +74,7 @@
         <Ammo xsi:type="MyObjectBuilder_ProjectileAmmoDefinition">
             <Id>
                 <TypeId>AmmoDefinition</TypeId>
-                <SubtypeId>MW_Rattler_S1_SG_Ammo</SubtypeId>
+                <SubtypeId>MW_Rattler_SRep_G2_E1_SG_Ammo</SubtypeId>
             </Id>
             <BasicProperties>
                 <DesiredSpeed>800</DesiredSpeed>
@@ -97,7 +97,7 @@
         <Ammo xsi:type="MyObjectBuilder_ProjectileAmmoDefinition">
             <Id>
                 <TypeId>AmmoDefinition</TypeId>
-                <SubtypeId>MW_Hammer_T1_Ammo</SubtypeId>
+                <SubtypeId>MW_Hammer_TArt_G1_E1_Ammo</SubtypeId>
             </Id>
             <BasicProperties>
                 <DesiredSpeed>800</DesiredSpeed>
@@ -120,7 +120,7 @@
         <Ammo xsi:type="MyObjectBuilder_ProjectileAmmoDefinition">
             <Id>
                 <TypeId>AmmoDefinition</TypeId>
-                <SubtypeId>MW_Anvil_T2_Ammo</SubtypeId>
+                <SubtypeId>MW_Anvil_TCan_G2_E1_Ammo</SubtypeId>
             </Id>
             <BasicProperties>
                 <DesiredSpeed>800</DesiredSpeed>
@@ -143,7 +143,7 @@
         <Ammo xsi:type="MyObjectBuilder_ProjectileAmmoDefinition">
             <Id>
                 <TypeId>AmmoDefinition</TypeId>
-                <SubtypeId>MW_Lance_S1_Ammo</SubtypeId>
+                <SubtypeId>MW_Lance_SRgn_G2_E1_Ammo</SubtypeId>
             </Id>
             <BasicProperties>
                 <DesiredSpeed>800</DesiredSpeed>
@@ -166,7 +166,7 @@
         <Ammo xsi:type="MyObjectBuilder_ProjectileAmmoDefinition">
             <Id>
                 <TypeId>AmmoDefinition</TypeId>
-                <SubtypeId>MW_Anvil_S2_Ammo</SubtypeId>
+                <SubtypeId>MW_Anvil_SCan_G2_E1_Ammo</SubtypeId>
             </Id>
             <BasicProperties>
                 <DesiredSpeed>800</DesiredSpeed>
@@ -189,7 +189,7 @@
         <Ammo xsi:type="MyObjectBuilder_ProjectileAmmoDefinition">
             <Id>
                 <TypeId>AmmoDefinition</TypeId>
-                <SubtypeId>MW_Thumper_M1_SG_Ammo</SubtypeId>
+                <SubtypeId>MW_Thumper_MBmb_G2_E1_SG_Ammo</SubtypeId>
             </Id>
             <BasicProperties>
                 <DesiredSpeed>200</DesiredSpeed>
@@ -212,7 +212,7 @@
         <Ammo xsi:type="MyObjectBuilder_ProjectileAmmoDefinition">
             <Id>
                 <TypeId>AmmoDefinition</TypeId>
-                <SubtypeId>MW_Hammer_L1_Ammo</SubtypeId>
+                <SubtypeId>MW_Hammer_LArt_G2_E1_Ammo</SubtypeId>
             </Id>
             <BasicProperties>
                 <DesiredSpeed>1000</DesiredSpeed>
@@ -235,7 +235,7 @@
         <Ammo xsi:type="MyObjectBuilder_ProjectileAmmoDefinition">
             <Id>
                 <TypeId>AmmoDefinition</TypeId>
-                <SubtypeId>MW_Hammer_M1_Ammo</SubtypeId>
+                <SubtypeId>MW_Hammer_MArt_G2_E1_Ammo</SubtypeId>
             </Id>
             <BasicProperties>
                 <DesiredSpeed>1000</DesiredSpeed>
@@ -255,5 +255,28 @@
             </ProjectileProperties>
         </Ammo>
 
+
+        <Ammo xsi:type="MyObjectBuilder_ProjectileAmmoDefinition">
+            <Id>
+                <TypeId>AmmoDefinition</TypeId>
+                <SubtypeId>MW_Scrapper_SRep_G2_E1_Ammo</SubtypeId>
+            </Id>
+            <BasicProperties>
+                <DesiredSpeed>800</DesiredSpeed>
+                <SpeedVariance>0</SpeedVariance>
+                <MaxTrajectory>800</MaxTrajectory>
+                <BackkickForce>1000</BackkickForce>
+                <PhysicalMaterial>GunAutocannonBullet</PhysicalMaterial>
+                <ExplosiveDamageMultiplier>0.8</ExplosiveDamageMultiplier>
+                <DeathMessage>CauseOfDeath_HeavyWeapons</DeathMessage>
+            </BasicProperties>
+            <ProjectileProperties>
+                <ProjectileTrailScale>0.6</ProjectileTrailScale>
+                <ProjectileHitImpulse>3</ProjectileHitImpulse>
+                <ProjectileMassDamage>500</ProjectileMassDamage>
+                <ProjectileHealthDamage>85</ProjectileHealthDamage>
+                <HeadShot>true</HeadShot>
+            </ProjectileProperties>
+        </Ammo>
     </Ammos>
 </Definitions>

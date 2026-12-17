@@ -2,19 +2,20 @@
 <Definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
     <BlueprintClassEntries>
         <!--AMMUNITION-->
-        <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Anvil_S1_AmmoBP" />
-        <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Hornet_T1_AmmoBP" />
-        <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Hornet_T2_AmmoBP" />
-        <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Rattler_S1_SG_AmmoBP" />
-        <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Hammer_T1_AmmoBP" />
+        <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Anvil_SCan_G1_E1_AmmoBP" />
+        <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Hornet_TMsl_G1_E1_AmmoBP" />
+        <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Hornet_TMsl_G2_E1_AmmoBP" />
+        <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Rattler_SRep_G2_E1_SG_AmmoBP" />
+        <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Hammer_TArt_G1_E1_AmmoBP" />
 
         <!--AMMUNITION-->
-        <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Anvil_T2_AmmoBP" />
-        <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Lance_S1_AmmoBP" />
-        <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Anvil_S2_AmmoBP" />
-        <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Thumper_M1_SG_AmmoBP" />
-        <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Hammer_L1_AmmoBP" />
-        <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Hammer_M1_AmmoBP" />
+        <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Anvil_TCan_G2_E1_AmmoBP" />
+        <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Lance_SRgn_G2_E1_AmmoBP" />
+        <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Anvil_SCan_G2_E1_AmmoBP" />
+        <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Thumper_MBmb_G2_E1_SG_AmmoBP" />
+        <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Hammer_LArt_G2_E1_AmmoBP" />
+        <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Hammer_MArt_G2_E1_AmmoBP" />
+        <Entry Class="EliteConsumables" BlueprintSubtypeId="MW_Scrapper_SRep_G2_E1_AmmoBP" />
 
     </BlueprintClassEntries>
     
@@ -22,111 +23,111 @@
         <Blueprint>
             <Id>
                 <TypeId>BlueprintDefinition</TypeId>
-                <SubtypeId>MW_Anvil_S1_AmmoBP</SubtypeId>
+                <SubtypeId>MW_Anvil_SCan_G1_E1_AmmoBP</SubtypeId>
             </Id>
-            <DisplayName>Anvil S1 Shell</DisplayName>
-            <Icon>Textures\GUI\Icons\Ammo\MW_Anvil_S1_Ammo.dds</Icon>
+            <DisplayName>Anvil Small Cannon Shell (Gen 1, E1)</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Anvil_SCan_G1_E1_Ammo.dds</Icon>
             <Prerequisites>
                 <Item Amount="70" TypeId="Ingot" SubtypeId="Iron" />
                 <Item Amount="20" TypeId="Ingot" SubtypeId="Nickel" />
                 <Item Amount="5" TypeId="Ingot" SubtypeId="Cobalt" />
                 <Item Amount="8" TypeId="Ingot" SubtypeId="Magnesium" />
             </Prerequisites>
-            <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Anvil_S1_AmmoMag" />
+            <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Anvil_SCan_G1_E1_AmmoMag" />
             <BaseProductionTimeInSeconds>10</BaseProductionTimeInSeconds>
         </Blueprint>
 
         <Blueprint>
             <Id>
                 <TypeId>BlueprintDefinition</TypeId>
-                <SubtypeId>MW_Hornet_T1_AmmoBP</SubtypeId>
+                <SubtypeId>MW_Hornet_TMsl_G1_E1_AmmoBP</SubtypeId>
             </Id>
-            <DisplayName>Hornet T1 Swarm Missile</DisplayName>
-            <Icon>Textures\GUI\Icons\Ammo\MW_Hornet_T1_Ammo.dds</Icon>
+            <DisplayName>Hornet Tiny Swarm Missile (Gen 1, E1)</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Hornet_TMsl_G1_E1_Ammo.dds</Icon>
             <Prerequisites>
                 <Item Amount="8" TypeId="Ingot" SubtypeId="Iron" />
                 <Item Amount="2" TypeId="Ingot" SubtypeId="Nickel" />
                 <Item Amount="5" TypeId="Ingot" SubtypeId="Silicon" />
                 <Item Amount="1" TypeId="Ingot" SubtypeId="Magnesium" />
             </Prerequisites>
-            <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Hornet_T1_AmmoMag" />
+            <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Hornet_TMsl_G1_E1_AmmoMag" />
             <BaseProductionTimeInSeconds>3</BaseProductionTimeInSeconds>
         </Blueprint>
 
         <Blueprint>
             <Id>
                 <TypeId>BlueprintDefinition</TypeId>
-                <SubtypeId>MW_Hornet_T2_AmmoBP</SubtypeId>
+                <SubtypeId>MW_Hornet_TMsl_G2_E1_AmmoBP</SubtypeId>
             </Id>
-            <DisplayName>Hornet T2 Swarm Missile</DisplayName>
-            <Icon>Textures\GUI\Icons\Ammo\MW_Hornet_T2_Ammo.dds</Icon>
+            <DisplayName>Hornet Tiny Swarm Missile (Gen 2, E1)</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Hornet_TMsl_G2_E1_Ammo.dds</Icon>
             <Prerequisites>
                 <Item Amount="8" TypeId="Ingot" SubtypeId="Iron" />
                 <Item Amount="2" TypeId="Ingot" SubtypeId="Nickel" />
                 <Item Amount="5" TypeId="Ingot" SubtypeId="Silicon" />
                 <Item Amount="1" TypeId="Ingot" SubtypeId="Magnesium" />
             </Prerequisites>
-            <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Hornet_T2_AmmoMag" />
+            <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Hornet_TMsl_G2_E1_AmmoMag" />
             <BaseProductionTimeInSeconds>3</BaseProductionTimeInSeconds>
         </Blueprint>
 
         <Blueprint>
             <Id>
                 <TypeId>BlueprintDefinition</TypeId>
-                <SubtypeId>MW_Rattler_S1_SG_AmmoBP</SubtypeId>
+                <SubtypeId>MW_Rattler_SRep_G2_E1_SG_AmmoBP</SubtypeId>
             </Id>
-            <DisplayName>Rattler S1 (SG) Shell</DisplayName>
-            <Icon>Textures\GUI\Icons\Ammo\MW_Rattler_S1_SG_Ammo.dds</Icon>
+            <DisplayName>Rattler Small Repeater Shell (SG, Gen 2, E1)</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Rattler_SRep_G2_E1_SG_Ammo.dds</Icon>
             <Prerequisites>
-                <Item Amount="4" TypeId="Ingot" SubtypeId="Iron" />
-                <Item Amount="2" TypeId="Ingot" SubtypeId="Nickel" />
-                <Item Amount="1" TypeId="Ingot" SubtypeId="Magnesium" />
+                <Item Amount="2" TypeId="Ingot" SubtypeId="Iron" />
+                <Item Amount="1" TypeId="Ingot" SubtypeId="Nickel" />
+                <Item Amount="0.2" TypeId="Ingot" SubtypeId="Magnesium" />
             </Prerequisites>
-            <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Rattler_S1_SG_AmmoMag" />
+            <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Rattler_SRep_G2_E1_SG_AmmoMag" />
             <BaseProductionTimeInSeconds>2</BaseProductionTimeInSeconds>
         </Blueprint>
 
         <Blueprint>
             <Id>
                 <TypeId>BlueprintDefinition</TypeId>
-                <SubtypeId>MW_Hammer_T1_AmmoBP</SubtypeId>
+                <SubtypeId>MW_Hammer_TArt_G1_E1_AmmoBP</SubtypeId>
             </Id>
-            <DisplayName>Hammer T1 Shell</DisplayName>
-            <Icon>Textures\GUI\Icons\Ammo\MW_Hammer_T1_Ammo.dds</Icon>
+            <DisplayName>Hammer Tiny Artillery Shell (Gen 1, E1)</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Hammer_TArt_G1_E1_Ammo.dds</Icon>
             <Prerequisites>
                 <Item Amount="140" TypeId="Ingot" SubtypeId="Iron" />
                 <Item Amount="40" TypeId="Ingot" SubtypeId="Nickel" />
                 <Item Amount="10" TypeId="Ingot" SubtypeId="Cobalt" />
                 <Item Amount="80" TypeId="Ingot" SubtypeId="Magnesium" />
             </Prerequisites>
-            <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Hammer_T1_AmmoMag" />
+            <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Hammer_TArt_G1_E1_AmmoMag" />
             <BaseProductionTimeInSeconds>30</BaseProductionTimeInSeconds>
         </Blueprint>
 
         <Blueprint>
             <Id>
                 <TypeId>BlueprintDefinition</TypeId>
-                <SubtypeId>MW_Anvil_T2_AmmoBP</SubtypeId>
+                <SubtypeId>MW_Anvil_TCan_G2_E1_AmmoBP</SubtypeId>
             </Id>
-            <DisplayName>Anvil T2 Shell</DisplayName>
-            <Icon>Textures\GUI\Icons\Ammo\MW_Anvil_T2_Shell.dds</Icon>
+            <DisplayName>Anvil Tiny Cannon Shell (Gen 2, E1)</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Anvil_TCan_G2_E1_Shell.dds</Icon>
             <Prerequisites>
                 <Item Amount="20" TypeId="Ingot" SubtypeId="Iron" />
                 <Item Amount="5" TypeId="Ingot" SubtypeId="Nickel" />
                 <Item Amount="1" TypeId="Ingot" SubtypeId="Cobalt" />
                 <Item Amount="5" TypeId="Ingot" SubtypeId="Magnesium" />
             </Prerequisites>
-            <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Anvil_T2_AmmoMag" />
+            <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Anvil_TCan_G2_E1_AmmoMag" />
             <BaseProductionTimeInSeconds>8</BaseProductionTimeInSeconds>
         </Blueprint>
 
         <Blueprint>
             <Id>
                 <TypeId>BlueprintDefinition</TypeId>
-                <SubtypeId>MW_Lance_S1_AmmoBP</SubtypeId>
+                <SubtypeId>MW_Lance_SRgn_G2_E1_AmmoBP</SubtypeId>
             </Id>
-            <DisplayName>Lance S1 Sabot</DisplayName>
-            <Icon>Textures\GUI\Icons\Ammo\MW_Lance_S1_Ammo.dds</Icon>
+            <DisplayName>Lance Small Railgun Sabot (Gen 2, E1)</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Lance_SRgn_G2_E1_Ammo.dds</Icon>
             <Prerequisites>
                 <Item Amount="50" TypeId="Ingot" SubtypeId="Iron" />
                 <Item Amount="15" TypeId="Ingot" SubtypeId="Nickel" />
@@ -134,76 +135,92 @@
                 <Item Amount="1" TypeId="Ingot" SubtypeId="Silver" />
                 <Item Amount="2" TypeId="Ingot" SubtypeId="Uranium" />
             </Prerequisites>
-            <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Lance_S1_AmmoMag" />
+            <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Lance_SRgn_G2_E1_AmmoMag" />
             <BaseProductionTimeInSeconds>15</BaseProductionTimeInSeconds>
         </Blueprint>
 
         <Blueprint>
             <Id>
                 <TypeId>BlueprintDefinition</TypeId>
-                <SubtypeId>MW_Anvil_S2_AmmoBP</SubtypeId>
+                <SubtypeId>MW_Anvil_SCan_G2_E1_AmmoBP</SubtypeId>
             </Id>
-            <DisplayName>Anvil S2 Shell</DisplayName>
-            <Icon>Textures\GUI\Icons\Ammo\MW_Anvil_S2_Ammo.dds</Icon>
+            <DisplayName>Anvil Small Cannon Shell (Gen 2, E1)</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Anvil_SCan_G2_E1_Ammo.dds</Icon>
             <Prerequisites>
                 <Item Amount="35" TypeId="Ingot" SubtypeId="Iron" />
                 <Item Amount="10" TypeId="Ingot" SubtypeId="Nickel" />
                 <Item Amount="3" TypeId="Ingot" SubtypeId="Cobalt" />
                 <Item Amount="8" TypeId="Ingot" SubtypeId="Magnesium" />
             </Prerequisites>
-            <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Anvil_S2_AmmoMag" />
+            <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Anvil_SCan_G2_E1_AmmoMag" />
             <BaseProductionTimeInSeconds>12</BaseProductionTimeInSeconds>
         </Blueprint>
 
         <Blueprint>
             <Id>
                 <TypeId>BlueprintDefinition</TypeId>
-                <SubtypeId>MW_Thumper_M1_SG_AmmoBP</SubtypeId>
+                <SubtypeId>MW_Thumper_MBmb_G2_E1_SG_AmmoBP</SubtypeId>
             </Id>
-            <DisplayName>Thumper M1 (SG) Bomb</DisplayName>
-            <Icon>Textures\GUI\Icons\Ammo\MW_Thumper_M1_SG_Ammo.dds</Icon>
+            <DisplayName>Thumper Medium Bomb Ammo (SG, Gen 2, E1)</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Thumper_MBmb_G2_E1_SG_Ammo.dds</Icon>
             <Prerequisites>
                 <Item Amount="80" TypeId="Ingot" SubtypeId="Iron" />
                 <Item Amount="25" TypeId="Ingot" SubtypeId="Nickel" />
-                <Item Amount="20" TypeId="Ingot" SubtypeId="Magnesium" />
+                <Item Amount="50" TypeId="Ingot" SubtypeId="Magnesium" />
             </Prerequisites>
-            <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Thumper_M1_SG_AmmoMag" />
+            <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Thumper_MBmb_G2_E1_SG_AmmoMag" />
             <BaseProductionTimeInSeconds>10</BaseProductionTimeInSeconds>
         </Blueprint>
 
         <Blueprint>
             <Id>
                 <TypeId>BlueprintDefinition</TypeId>
-                <SubtypeId>MW_Hammer_L1_AmmoBP</SubtypeId>
+                <SubtypeId>MW_Hammer_LArt_G2_E1_AmmoBP</SubtypeId>
             </Id>
-            <DisplayName>Hammer L1 Shell</DisplayName>
-            <Icon>Textures\GUI\Icons\Ammo\MW_Hammer_L1_Ammo.dds</Icon>
+            <DisplayName>Hammer Large Artillery Shell (Gen 2, E1)</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Hammer_LArt_G2_E1_Ammo.dds</Icon>
             <Prerequisites>
-                <Item Amount="200" TypeId="Ingot" SubtypeId="Iron" />
-                <Item Amount="60" TypeId="Ingot" SubtypeId="Nickel" />
-                <Item Amount="20" TypeId="Ingot" SubtypeId="Cobalt" />
-                <Item Amount="120" TypeId="Ingot" SubtypeId="Magnesium" />
+                <Item Amount="100" TypeId="Ingot" SubtypeId="Iron" />
+                <Item Amount="20" TypeId="Ingot" SubtypeId="Nickel" />
+                <Item Amount="10" TypeId="Ingot" SubtypeId="Cobalt" />
+                <Item Amount="25" TypeId="Ingot" SubtypeId="Magnesium" />
             </Prerequisites>
-            <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Hammer_L1_AmmoMag" />
+            <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Hammer_LArt_G2_E1_AmmoMag" />
             <BaseProductionTimeInSeconds>40</BaseProductionTimeInSeconds>
         </Blueprint>
 
         <Blueprint>
             <Id>
                 <TypeId>BlueprintDefinition</TypeId>
-                <SubtypeId>MW_Hammer_M1_AmmoBP</SubtypeId>
+                <SubtypeId>MW_Hammer_MArt_G2_E1_AmmoBP</SubtypeId>
             </Id>
-            <DisplayName>Hammer M1 Shell</DisplayName>
-            <Icon>Textures\GUI\Icons\Ammo\MW_Hammer_M1_Ammo.dds</Icon>
+            <DisplayName>Hammer Medium Artillery Shell (Gen 2, E1)</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Hammer_MArt_G2_E1_Ammo.dds</Icon>
             <Prerequisites>
-                <Item Amount="200" TypeId="Ingot" SubtypeId="Iron" />
-                <Item Amount="60" TypeId="Ingot" SubtypeId="Nickel" />
-                <Item Amount="20" TypeId="Ingot" SubtypeId="Cobalt" />
-                <Item Amount="120" TypeId="Ingot" SubtypeId="Magnesium" />
+                <Item Amount="50" TypeId="Ingot" SubtypeId="Iron" />
+                <Item Amount="10" TypeId="Ingot" SubtypeId="Nickel" />
+                <Item Amount="5" TypeId="Ingot" SubtypeId="Cobalt" />
+                <Item Amount="15" TypeId="Ingot" SubtypeId="Magnesium" />
             </Prerequisites>
-            <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Hammer_M1_AmmoMag" />
+            <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Hammer_MArt_G2_E1_AmmoMag" />
             <BaseProductionTimeInSeconds>40</BaseProductionTimeInSeconds>
         </Blueprint>
 
+
+        <Blueprint>
+            <Id>
+                <TypeId>BlueprintDefinition</TypeId>
+                <SubtypeId>MW_Scrapper_SRep_G2_E1_AmmoBP</SubtypeId>
+            </Id>
+            <DisplayName>Scrapper Small Repeater Shell (Gen 2, E1)</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Rattler_SRep_G2_E1_SG_Ammo.dds</Icon> <!-- placeholder: Rattler Small Repeater (SG, Gen 2, E1) asset until a Scrapper one exists -->
+            <Prerequisites>
+                <Item Amount="2" TypeId="Ingot" SubtypeId="Iron" />
+                <Item Amount="1" TypeId="Ingot" SubtypeId="Nickel" />
+                <Item Amount="0.2" TypeId="Ingot" SubtypeId="Magnesium" />
+            </Prerequisites>
+            <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Scrapper_SRep_G2_E1_AmmoMag" />
+            <BaseProductionTimeInSeconds>2</BaseProductionTimeInSeconds>
+        </Blueprint>
     </Blueprints>
 </Definitions>

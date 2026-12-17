@@ -5,10 +5,10 @@
         <AmmoMagazine>
             <Id>
                 <TypeId>AmmoMagazine</TypeId>
-                <SubtypeId>MW_Anvil_S1_AmmoMag</SubtypeId>
+                <SubtypeId>MW_Anvil_SCan_G1_E1_AmmoMag</SubtypeId>
             </Id>
-            <DisplayName>Anvil S1 Shell</DisplayName>
-            <Icon>Textures\GUI\Icons\Ammo\MW_Anvil_S1_Ammo.dds</Icon>
+            <DisplayName>Anvil Small Cannon Shell (Gen 1, E1)</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Anvil_SCan_G1_E1_Ammo.dds</Icon>
             <Size>
                 <X>0.25</X>
                 <Y>0.2</Y>
@@ -16,10 +16,10 @@
             </Size>
             <Mass>120</Mass>
             <Volume>120</Volume>
-            <Model>Models\Ammo\MW_Anvil_S1_Shell.mwm</Model>
+            <Model>Models\Ammo\MW_Anvil_SCan_G1_E1_Shell.mwm</Model>
             <PhysicalMaterial>Ammo</PhysicalMaterial>
             <Capacity>1</Capacity>
-            <AmmoDefinitionId Subtype="MW_Anvil_S1_Ammo" />
+            <AmmoDefinitionId Subtype="MW_Anvil_SCan_G1_E1_Ammo" />
 
             <MinimumOfferAmount>30</MinimumOfferAmount>
             <MaximumOfferAmount>300</MaximumOfferAmount>
@@ -31,10 +31,10 @@
         <AmmoMagazine>
             <Id>
                 <TypeId>AmmoMagazine</TypeId>
-                <SubtypeId>MW_Hornet_T1_AmmoMag</SubtypeId>
+                <SubtypeId>MW_Hornet_TMsl_G1_E1_AmmoMag</SubtypeId>
             </Id>
-            <DisplayName>Hornet T1 Missile Round</DisplayName>
-            <Icon>Textures\GUI\Icons\Ammo\MW_Hornet_T1_Ammo.dds</Icon>
+            <DisplayName>Hornet Tiny Missile Round (Gen 1, E1)</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Hornet_TMsl_G1_E1_Ammo.dds</Icon>
             <Size>
                 <X>0.25</X>
                 <Y>0.2</Y>
@@ -42,10 +42,10 @@
             </Size>
             <Mass>12</Mass>
             <Volume>4</Volume>
-            <Model>Models\Ammo\MW_Hornet_T1_Ammo.mwm</Model>
+            <Model>Models\Ammo\MW_Hornet_TMsl_G1_E1_Ammo.mwm</Model>
             <PhysicalMaterial>Ammo</PhysicalMaterial>
             <Capacity>1</Capacity>
-            <AmmoDefinitionId Subtype="MW_Hornet_T1_Ammo" />
+            <AmmoDefinitionId Subtype="MW_Hornet_TMsl_G1_E1_Ammo" />
 
             <MinimumOfferAmount>30</MinimumOfferAmount>
             <MaximumOfferAmount>300</MaximumOfferAmount>
@@ -57,10 +57,10 @@
         <AmmoMagazine>
             <Id>
                 <TypeId>AmmoMagazine</TypeId>
-                <SubtypeId>MW_Hornet_T2_AmmoMag</SubtypeId>
+                <SubtypeId>MW_Hornet_TMsl_G2_E1_AmmoMag</SubtypeId>
             </Id>
-            <DisplayName>Hornet T2 Missile Round</DisplayName>
-            <Icon>Textures\GUI\Icons\Ammo\MW_Hornet_T2_Ammo.dds</Icon>
+            <DisplayName>Hornet Tiny Missile Round (Gen 2, E1)</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Hornet_TMsl_G2_E1_Ammo.dds</Icon>
             <Size>
                 <X>0.25</X>
                 <Y>0.2</Y>
@@ -68,10 +68,10 @@
             </Size>
             <Mass>12</Mass>
             <Volume>4</Volume>
-            <Model>Models\Ammo\MW_Hornet_T2_Ammo.mwm</Model>
+            <Model>Models\Ammo\MW_Hornet_TMsl_G2_E1_Ammo.mwm</Model>
             <PhysicalMaterial>Ammo</PhysicalMaterial>
             <Capacity>1</Capacity>
-            <AmmoDefinitionId Subtype="MW_Hornet_T2_Ammo" />
+            <AmmoDefinitionId Subtype="MW_Hornet_TMsl_G2_E1_Ammo" />
 
             <MinimumOfferAmount>30</MinimumOfferAmount>
             <MaximumOfferAmount>300</MaximumOfferAmount>
@@ -83,10 +83,10 @@
         <AmmoMagazine>
             <Id>
                 <TypeId>AmmoMagazine</TypeId>
-                <SubtypeId>MW_Anvil_T1_AmmoMag</SubtypeId>
+                <SubtypeId>MW_Anvil_TCan_G1_E1_AmmoMag</SubtypeId>
             </Id>
-            <DisplayName>Anvil T1 Shell</DisplayName>
-            <Icon>Textures\GUI\Icons\Ammo\MW_Anvil_S1_Ammo.dds</Icon>
+            <DisplayName>Anvil Tiny Cannon Shell (Gen 1, E1)</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Anvil_SCan_G1_E1_Ammo.dds</Icon>
             <Size>
                 <X>0.25</X>
                 <Y>0.2</Y>
@@ -94,10 +94,10 @@
             </Size>
             <Mass>40</Mass>
             <Volume>40</Volume>
-            <Model>Models\Ammo\MW_Anvil_S1_Shell.mwm</Model>
+            <Model>Models\Ammo\MW_Anvil_SCan_G1_E1_Shell.mwm</Model>
             <PhysicalMaterial>Ammo</PhysicalMaterial>
             <Capacity>1</Capacity>
-            <AmmoDefinitionId Subtype="MW_Anvil_T1_Ammo" />
+            <AmmoDefinitionId Subtype="MW_Anvil_TCan_G1_E1_Ammo" />
 
             <MinimumOfferAmount>30</MinimumOfferAmount>
             <MaximumOfferAmount>300</MaximumOfferAmount>
@@ -109,10 +109,10 @@
         <AmmoMagazine>
             <Id>
                 <TypeId>AmmoMagazine</TypeId>
-                <SubtypeId>MW_Rattler_S1_SG_AmmoMag</SubtypeId>
+                <SubtypeId>MW_Rattler_SRep_G2_E1_SG_AmmoMag</SubtypeId>
             </Id>
-            <DisplayName>Rattler S1 (SG) Shell</DisplayName>
-            <Icon>Textures\GUI\Icons\Ammo\MW_Rattler_S1_SG_Ammo.dds</Icon>
+            <DisplayName>Rattler Small Repeater Shell (SG, Gen 2, E1)</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Rattler_SRep_G2_E1_SG_Ammo.dds</Icon>
             <Size>
                 <X>0.04</X>
                 <Y>0.04</Y>
@@ -120,10 +120,10 @@
             </Size>
             <Mass>2</Mass>
             <Volume>1</Volume>
-            <Model>Models\Ammo\MW_Rattler_S1_SG_Ammo.mwm</Model>
+            <Model>Models\Ammo\MW_Rattler_SRep_G2_E1_SG_Ammo.mwm</Model>
             <PhysicalMaterial>Ammo</PhysicalMaterial>
             <Capacity>1</Capacity>
-            <AmmoDefinitionId Subtype="MW_Rattler_S1_SG_Ammo" />
+            <AmmoDefinitionId Subtype="MW_Rattler_SRep_G2_E1_SG_Ammo" />
         
             <MinimumOfferAmount>30</MinimumOfferAmount>
             <MaximumOfferAmount>300</MaximumOfferAmount>
@@ -135,10 +135,10 @@
         <AmmoMagazine>
             <Id>
                 <TypeId>AmmoMagazine</TypeId>
-                <SubtypeId>MW_Hammer_T1_AmmoMag</SubtypeId>
+                <SubtypeId>MW_Hammer_TArt_G1_E1_AmmoMag</SubtypeId>
             </Id>
-            <DisplayName>Hammer T1 Shell</DisplayName>
-            <Icon>Textures\GUI\Icons\Ammo\MW_Anvil_S1_Ammo.dds</Icon>
+            <DisplayName>Hammer Tiny Artillery Shell (Gen 1, E1)</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Anvil_SCan_G1_E1_Ammo.dds</Icon>
             <Size>
                 <X>0.25</X>
                 <Y>0.2</Y>
@@ -146,10 +146,10 @@
             </Size>
             <Mass>1000</Mass>
             <Volume>500</Volume>
-            <Model>Models\Ammo\MW_Hammer_T1_Ammo.mwm</Model>
+            <Model>Models\Ammo\MW_Hammer_TArt_G1_E1_Ammo.mwm</Model>
             <PhysicalMaterial>Ammo</PhysicalMaterial>
             <Capacity>1</Capacity>
-            <AmmoDefinitionId Subtype="MW_Hammer_T1_Ammo" />
+            <AmmoDefinitionId Subtype="MW_Hammer_TArt_G1_E1_Ammo" />
 
             <MinimumOfferAmount>30</MinimumOfferAmount>
             <MaximumOfferAmount>300</MaximumOfferAmount>
@@ -161,10 +161,10 @@
         <AmmoMagazine>
             <Id>
                 <TypeId>AmmoMagazine</TypeId>
-                <SubtypeId>MW_Anvil_T2_AmmoMag</SubtypeId>
+                <SubtypeId>MW_Anvil_TCan_G2_E1_AmmoMag</SubtypeId>
             </Id>
-            <DisplayName>Anvil T2 Shell</DisplayName>
-            <Icon>Textures\GUI\Icons\Ammo\MW_Anvil_T2_Shell.dds</Icon>
+            <DisplayName>Anvil Tiny Cannon Shell (Gen 2, E1)</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Anvil_TCan_G2_E1_Shell.dds</Icon>
             <Size>
                 <X>0.25</X>
                 <Y>0.2</Y>
@@ -172,10 +172,10 @@
             </Size>
             <Mass>80</Mass>
             <Volume>30</Volume>
-            <Model>Models\Ammo\MW_Anvil_T2_Shell.mwm</Model>
+            <Model>Models\Ammo\MW_Anvil_TCan_G2_E1_Shell.mwm</Model>
             <PhysicalMaterial>Ammo</PhysicalMaterial>
             <Capacity>1</Capacity>
-            <AmmoDefinitionId Subtype="MW_Anvil_T2_Ammo" />
+            <AmmoDefinitionId Subtype="MW_Anvil_TCan_G2_E1_Ammo" />
 
             <MinimumOfferAmount>30</MinimumOfferAmount>
             <MaximumOfferAmount>300</MaximumOfferAmount>
@@ -187,10 +187,10 @@
         <AmmoMagazine>
             <Id>
                 <TypeId>AmmoMagazine</TypeId>
-                <SubtypeId>MW_Lance_S1_AmmoMag</SubtypeId>
+                <SubtypeId>MW_Lance_SRgn_G2_E1_AmmoMag</SubtypeId>
             </Id>
-            <DisplayName>Lance S1 Sabot</DisplayName>
-            <Icon>Textures\GUI\Icons\Ammo\MW_Lance_S1_Ammo.dds</Icon>
+            <DisplayName>Lance Small Railgun Sabot (Gen 2, E1)</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Lance_SRgn_G2_E1_Ammo.dds</Icon>
             <Size>
                 <X>0.25</X>
                 <Y>0.2</Y>
@@ -198,10 +198,10 @@
             </Size>
             <Mass>500</Mass>
             <Volume>60</Volume>
-            <Model>Models\Ammo\MW_Lance_S1_Ammo.mwm</Model>
+            <Model>Models\Ammo\MW_Lance_SRgn_G2_E1_Ammo.mwm</Model>
             <PhysicalMaterial>Ammo</PhysicalMaterial>
             <Capacity>1</Capacity>
-            <AmmoDefinitionId Subtype="MW_Lance_S1_Ammo" />
+            <AmmoDefinitionId Subtype="MW_Lance_SRgn_G2_E1_Ammo" />
 
             <MinimumOfferAmount>30</MinimumOfferAmount>
             <MaximumOfferAmount>300</MaximumOfferAmount>
@@ -213,10 +213,10 @@
         <AmmoMagazine>
             <Id>
                 <TypeId>AmmoMagazine</TypeId>
-                <SubtypeId>MW_Anvil_S2_AmmoMag</SubtypeId>
+                <SubtypeId>MW_Anvil_SCan_G2_E1_AmmoMag</SubtypeId>
             </Id>
-            <DisplayName>Anvil S2 Shell</DisplayName>
-            <Icon>Textures\GUI\Icons\Ammo\MW_Anvil_S2_Ammo.dds</Icon>
+            <DisplayName>Anvil Small Cannon Shell (Gen 2, E1)</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Anvil_SCan_G2_E1_Ammo.dds</Icon>
             <Size>
                 <X>0.25</X>
                 <Y>0.2</Y>
@@ -224,10 +224,10 @@
             </Size>
             <Mass>250</Mass>
             <Volume>45</Volume>
-            <Model>Models\Ammo\MW_Anvil_S2_Ammo.mwm</Model>
+            <Model>Models\Ammo\MW_Anvil_SCan_G2_E1_Ammo.mwm</Model>
             <PhysicalMaterial>Ammo</PhysicalMaterial>
             <Capacity>1</Capacity>
-            <AmmoDefinitionId Subtype="MW_Anvil_S2_Ammo" />
+            <AmmoDefinitionId Subtype="MW_Anvil_SCan_G2_E1_Ammo" />
 
             <MinimumOfferAmount>30</MinimumOfferAmount>
             <MaximumOfferAmount>300</MaximumOfferAmount>
@@ -239,10 +239,10 @@
         <AmmoMagazine>
             <Id>
                 <TypeId>AmmoMagazine</TypeId>
-                <SubtypeId>MW_Thumper_M1_SG_AmmoMag</SubtypeId>
+                <SubtypeId>MW_Thumper_MBmb_G2_E1_SG_AmmoMag</SubtypeId>
             </Id>
-            <DisplayName>Thumper M1 (SG) Bomb</DisplayName>
-            <Icon>Textures\GUI\Icons\Ammo\MW_Thumper_M1_SG_Ammo.dds</Icon>
+            <DisplayName>Thumper Medium Bomb Ammo (SG, Gen 2, E1)</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Thumper_MBmb_G2_E1_SG_Ammo.dds</Icon>
             <Size>
                 <X>0.64</X>
                 <Y>0.64</Y>
@@ -250,10 +250,10 @@
             </Size>
             <Mass>1000</Mass>
             <Volume>500</Volume>
-            <Model>Models\Ammo\MW_Thumper_M1_SG_Ammo.mwm</Model>
+            <Model>Models\Ammo\MW_Thumper_MBmb_G2_E1_SG_Ammo.mwm</Model>
             <PhysicalMaterial>Ammo</PhysicalMaterial>
             <Capacity>1</Capacity>
-            <AmmoDefinitionId Subtype="MW_Thumper_M1_SG_Ammo" />
+            <AmmoDefinitionId Subtype="MW_Thumper_MBmb_G2_E1_SG_Ammo" />
 
             <MinimumOfferAmount>30</MinimumOfferAmount>
             <MaximumOfferAmount>300</MaximumOfferAmount>
@@ -265,21 +265,21 @@
         <AmmoMagazine>
             <Id>
                 <TypeId>AmmoMagazine</TypeId>
-                <SubtypeId>MW_Hammer_L1_AmmoMag</SubtypeId>
+                <SubtypeId>MW_Hammer_LArt_G2_E1_AmmoMag</SubtypeId>
             </Id>
-            <DisplayName>Hammer L1 Shell</DisplayName>
-            <Icon>Textures\GUI\Icons\Ammo\MW_Hammer_L1_Ammo.dds</Icon>
+            <DisplayName>Hammer Large Artillery Shell (Gen 2, E1)</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Hammer_LArt_G2_E1_Ammo.dds</Icon>
             <Size>
                 <X>0.25</X>
                 <Y>0.2</Y>
                 <Z>0.2</Z>
             </Size>
-            <Mass>600</Mass>
-            <Volume>400</Volume>
-            <Model>Models\Ammo\MW_Hammer_L1_Ammo.mwm</Model>
+            <Mass>300</Mass>
+            <Volume>200</Volume>
+            <Model>Models\Ammo\MW_Hammer_LArt_G2_E1_Ammo.mwm</Model>
             <PhysicalMaterial>Ammo</PhysicalMaterial>
             <Capacity>1</Capacity>
-            <AmmoDefinitionId Subtype="MW_Hammer_L1_Ammo" />
+            <AmmoDefinitionId Subtype="MW_Hammer_LArt_G2_E1_Ammo" />
 
             <MinimumOfferAmount>30</MinimumOfferAmount>
             <MaximumOfferAmount>300</MaximumOfferAmount>
@@ -291,21 +291,21 @@
         <AmmoMagazine>
             <Id>
                 <TypeId>AmmoMagazine</TypeId>
-                <SubtypeId>MW_Hammer_M1_AmmoMag</SubtypeId>
+                <SubtypeId>MW_Hammer_MArt_G2_E1_AmmoMag</SubtypeId>
             </Id>
-            <DisplayName>Hammer M1 Shell</DisplayName>
-            <Icon>Textures\GUI\Icons\Ammo\MW_Hammer_M1_Ammo.dds</Icon>
+            <DisplayName>Hammer Medium Artillery Shell (Gen 2, E1)</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Hammer_MArt_G2_E1_Ammo.dds</Icon>
             <Size>
                 <X>0.25</X>
                 <Y>0.2</Y>
                 <Z>0.2</Z>
             </Size>
-            <Mass>600</Mass>
-            <Volume>400</Volume>
-            <Model>Models\Ammo\MW_Hammer_M1_Ammo.mwm</Model>
+            <Mass>200</Mass>
+            <Volume>150</Volume>
+            <Model>Models\Ammo\MW_Hammer_MArt_G2_E1_Ammo.mwm</Model>
             <PhysicalMaterial>Ammo</PhysicalMaterial>
             <Capacity>1</Capacity>
-            <AmmoDefinitionId Subtype="MW_Hammer_M1_Ammo" />
+            <AmmoDefinitionId Subtype="MW_Hammer_MArt_G2_E1_Ammo" />
 
             <MinimumOfferAmount>30</MinimumOfferAmount>
             <MaximumOfferAmount>300</MaximumOfferAmount>
@@ -314,5 +314,31 @@
             <CanPlayerOrder>true</CanPlayerOrder>
         </AmmoMagazine>
 
+
+        <AmmoMagazine>
+            <Id>
+                <TypeId>AmmoMagazine</TypeId>
+                <SubtypeId>MW_Scrapper_SRep_G2_E1_AmmoMag</SubtypeId>
+            </Id>
+            <DisplayName>Scrapper Small Repeater Shell (Gen 2, E1)</DisplayName>
+            <Icon>Textures\GUI\Icons\Ammo\MW_Rattler_SRep_G2_E1_SG_Ammo.dds</Icon> <!-- placeholder: Rattler Small Repeater (SG, Gen 2, E1) asset until a Scrapper one exists -->
+            <Size>
+                <X>0.04</X>
+                <Y>0.04</Y>
+                <Z>0.15</Z>
+            </Size>
+            <Mass>2</Mass>
+            <Volume>1</Volume>
+            <Model>Models\Ammo\MW_Rattler_SRep_G2_E1_SG_Ammo.mwm</Model> <!-- placeholder: Rattler Small Repeater (SG, Gen 2, E1) asset until a Scrapper one exists -->
+            <PhysicalMaterial>Ammo</PhysicalMaterial>
+            <Capacity>1</Capacity>
+            <AmmoDefinitionId Subtype="MW_Scrapper_SRep_G2_E1_Ammo" />
+        
+            <MinimumOfferAmount>30</MinimumOfferAmount>
+            <MaximumOfferAmount>300</MaximumOfferAmount>
+            <MinimumOrderAmount>10</MinimumOrderAmount>
+            <MaximumOrderAmount>1000</MaximumOrderAmount>
+            <CanPlayerOrder>true</CanPlayerOrder>
+        </AmmoMagazine>
     </AmmoMagazines>
 </Definitions>

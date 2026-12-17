@@ -1,0 +1,49 @@
+<?xml version="1.0" ?>
+<Definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<CubeBlocks>
+		<Definition xsi:type="MyObjectBuilder_ConveyorSorterDefinition">
+			<Id>
+				<TypeId>ConveyorSorter</TypeId>
+				<SubtypeId>MW_Hammer_MArt_G2_E1</SubtypeId> <!-- Must match SubtypeId in the weapon .cs -->
+			</Id>
+			<DisplayName>Hammer Medium Artillery (Gen 2, E1)</DisplayName>
+			<Description>Medium artillery turret with two elevating arms, each carrying a single long-range barrel.</Description>
+			<Icon>Textures\GUI\Icons\Cubes\MW_Hammer_MArt_G2_E1.dds</Icon>
+			<CubeSize>Large</CubeSize>
+			<BlockTopology>TriangleMesh</BlockTopology>
+			<Size x="5" y="3" z="5" /> <!-- Block size in cubes. Mount points below are in the same units. -->
+			<ModelOffset x="0" y="0" z="0" />
+			<Model>Models\Cubes\large\MW_Hammer_MArt_G2_E1.mwm</Model> <!-- Base model only; the Azimuth/Elevation subparts are loaded through the model's subpart empties. -->
+			<Components>
+				<!-- Order matters: components are installed top to bottom as the block is built. Repeating a type (e.g. SteelPlate first and last) is allowed. -->
+				<Component Subtype="SteelPlate" Count="75" />
+				<Component Subtype="Construction" Count="60" />
+				<Component Subtype="MetalGrid" Count="30" />
+				<Component Subtype="Motor" Count="30" />
+				<Component Subtype="LargeTube" Count="40" />
+				<Component Subtype="Computer" Count="20" />
+				<Component Subtype="SteelPlate" Count="225" />
+			</Components>
+			<CriticalComponent Subtype="Computer" Index="0" /> <!-- The block stops working once this component is damaged. -->
+			<MountPoints>
+				<MountPoint Side="Front" StartX="0.00" StartY="0.00" EndX="5.00" EndY="3.00" Enabled="false"/>
+				<MountPoint Side="Back" StartX="0.00" StartY="0.00" EndX="5.00" EndY="3.00" Enabled="false"/>
+				<MountPoint Side="Left" StartX="0.00" StartY="0.00" EndX="5.00" EndY="3.00" Enabled="false"/>
+				<MountPoint Side="Right" StartX="0.00" StartY="0.00" EndX="5.00" EndY="3.00" Enabled="false"/>
+				<MountPoint Side="Top" StartX="0.00" StartY="0.00" EndX="5.00" EndY="5.00" Enabled="false"/>
+				<MountPoint Side="Bottom" StartX="0.00" StartY="0.00" EndX="5.00" EndY="5.00"/>
+			</MountPoints>
+			<InventorySize>
+				<!-- Inventory volume in cubic metres (X*Y*Z). WeaponCore overrides it with InventorySize in the weapon .cs. -->
+				<X>2</X>
+				<Y>1.5</Y>
+				<Z>2</Z>
+			</InventorySize>
+			<BlockPairName>MW_Hammer_MArt_G2_E1</BlockPairName>
+			<EdgeType>Light</EdgeType>
+			<BuildTimeSeconds>60</BuildTimeSeconds>
+			<WeaponDefinitionId Subtype="MW_Hammer_MArt_G2_E1" /> <!-- Links the block to its WeaponCore definition -->
+			<ResourceSinkGroup>Defense</ResourceSinkGroup> <!-- Power priority group -->
+		</Definition>
+	</CubeBlocks>
+</Definitions>

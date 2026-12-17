@@ -11,21 +11,22 @@ namespace Scripts
             // PartDefinitions(Your1stDefinition, Your2ndDefinition, Your3rdDefinition);
             // PartDefinitions includes both weapons and phantoms
             PartDefinitions(
-                MW_Ember_T1,
-                MW_Anvil_S1,
-                MW_Anvil_S2,
-                MW_Lumen_T1,
-                MW_Lumen_M1,
-                MW_Hornet_T1,
-                MW_Hornet_T2,
-                MW_Anvil_T1,
-                MW_Rattler_S1_SG,
-                MW_Hammer_T1,
-                MW_Anvil_T2,
-                MW_Lance_S1,
-                MW_Thumper_M1_SG,
-                MW_Hammer_L1,
-                MW_Hammer_M1
+                MW_Ember_TCan_G1_E1,
+                MW_Anvil_SCan_G1_E1,
+                MW_Anvil_SCan_G2_E1,
+                MW_Lumen_TLsr_G1_E1,
+                MW_Lumen_MLsr_G1_E1,
+                MW_Hornet_TMsl_G1_E1,
+                MW_Hornet_TMsl_G2_E1,
+                MW_Anvil_TCan_G1_E1,
+                MW_Rattler_SRep_G2_E1_SG,
+                MW_Hammer_TArt_G1_E1,
+                MW_Anvil_TCan_G2_E1,
+                MW_Lance_SRgn_G2_E1,
+                MW_Thumper_MBmb_G2_E1_SG,
+                MW_Hammer_LArt_G2_E1,
+                MW_Hammer_MArt_G2_E1,
+                MW_Scrapper_SRep_G2_E1
             );
 
 
