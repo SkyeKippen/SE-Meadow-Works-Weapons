@@ -32,6 +32,12 @@
 				<MountPoint Side="Top" StartX="0.00" StartY="0.00" EndX="3.00" EndY="2.00"/>
 				<MountPoint Side="Bottom" StartX="0.00" StartY="0.00" EndX="3.00" EndY="5.00"/>
 			</MountPoints>
+			<BuildProgressModels>
+				<!-- Construction stages from the .blend (BS1-BS3): skeleton, internals exposed, side plates on. -->
+				<Model BuildPercentUpperBound="0.33" File="Models\Cubes\small\MW_Thumper_MBmb_G2_E1_SG_BS1.mwm" />
+				<Model BuildPercentUpperBound="0.66" File="Models\Cubes\small\MW_Thumper_MBmb_G2_E1_SG_BS2.mwm" />
+				<Model BuildPercentUpperBound="1.00" File="Models\Cubes\small\MW_Thumper_MBmb_G2_E1_SG_BS3.mwm" />
+			</BuildProgressModels>
 			<InventorySize>
 				<X>1.1447</X>
 				<Y>1.1447</Y>

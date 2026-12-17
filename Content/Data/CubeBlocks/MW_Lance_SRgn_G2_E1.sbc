@@ -34,6 +34,12 @@
 				<MountPoint Side="Top" StartX="0.00" StartY="0.00" EndX="3.00" EndY="3.00" Enabled="false"/>
 				<MountPoint Side="Bottom" StartX="0.00" StartY="0.00" EndX="3.00" EndY="3.00"/>
 			</MountPoints>
+			<BuildProgressModels>
+				<!-- Construction stages from the .blend (BS1-BS3). Each shows the whole weapon at rest. -->
+				<Model BuildPercentUpperBound="0.33" File="Models\Cubes\large\MW_Lance_SRgn_G2_E1_BS1.mwm" />
+				<Model BuildPercentUpperBound="0.66" File="Models\Cubes\large\MW_Lance_SRgn_G2_E1_BS2.mwm" />
+				<Model BuildPercentUpperBound="1.00" File="Models\Cubes\large\MW_Lance_SRgn_G2_E1_BS3.mwm" />
+			</BuildProgressModels>
 			<InventorySize>
 				<!-- Inventory volume in cubic metres (X*Y*Z). WeaponCore overrides it with InventorySize in the weapon .cs. -->
 				<X>1</X>
