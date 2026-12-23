@@ -47,6 +47,8 @@
             <IsToolCategory>true</IsToolCategory>
             <ItemIds>
                 <string>ConveyorSorter/MW_Rattler_SRep_G2_E1_SG</string>
+                <string>ConveyorSorter/MW_Thumper_MBmb_G2_E1_SG</string>
+                <string>ConveyorSorter/MW_Hornet_TMsl_G2_E1</string>
             </ItemIds>
         </Category>
 

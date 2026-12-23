@@ -127,7 +127,7 @@ namespace Scripts {
                     ElevateRate = 0.01f, // Max traversal speed of elevation subpart in radians per tick.
                     MinAzimuth = -180, // Az/Ele figures are in degrees
                     MaxAzimuth = 180,
-                    MinElevation = -10, // The model clears down to -20 if this is lowered.
+                    MinElevation = -20, // Model and control camera verified clear down to -20.
                     MaxElevation = 75,
                     HomeAzimuth = 0, // Default resting rotation angle
                     HomeElevation = 0, // Default resting elevation

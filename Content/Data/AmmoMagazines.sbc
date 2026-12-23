@@ -329,7 +329,7 @@
             </Size>
             <Mass>2</Mass>
             <Volume>1</Volume>
-            <Model>Models\Ammo\MW_Rattler_SRep_G2_E1_SG_Ammo.mwm</Model> <!-- placeholder: Rattler Small Repeater (SG, Gen 2, E1) asset until a Scrapper one exists -->
+            <Model>Models\Ammo\MW_Scrapper_SRep_G2_E1_Ammo.mwm</Model>
             <PhysicalMaterial>Ammo</PhysicalMaterial>
             <Capacity>1</Capacity>
             <AmmoDefinitionId Subtype="MW_Scrapper_SRep_G2_E1_Ammo" />

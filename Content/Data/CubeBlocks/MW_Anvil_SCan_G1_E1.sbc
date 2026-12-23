@@ -9,6 +9,7 @@
 			<DisplayName>Anvil Small Cannon (Gen 1, E1)</DisplayName>
 			<Description>Optional Text Here</Description>
 			<Icon>Textures\GUI\Icons\Cubes\MW_Anvil_SCan_G1_E1.dds</Icon>
+			<Public>false</Public>
 			<CubeSize>Large</CubeSize>
 			<BlockTopology>TriangleMesh</BlockTopology>
 			<Size x="3" y="1" z="3" />

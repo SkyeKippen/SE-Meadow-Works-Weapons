@@ -9,6 +9,7 @@
             <DisplayName>Lumen Medium Laser (Gen 1, E1)</DisplayName>
             <Description>Optional Text Here</Description>
             <Icon>Textures\GUI\Icons\Cubes\MW_Lumen_MLsr_G1_E1.dds</Icon>
+            <Public>false</Public>
             <CubeSize>Large</CubeSize>
             <BlockTopology>TriangleMesh</BlockTopology>
             <Size x="5" y="2" z="5" />

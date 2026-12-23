@@ -27,6 +27,7 @@
             </Id>
             <DisplayName>Anvil Small Cannon Shell (Gen 1, E1)</DisplayName>
             <Icon>Textures\GUI\Icons\Ammo\MW_Anvil_SCan_G1_E1_Ammo.dds</Icon>
+            <Public>false</Public>
             <Prerequisites>
                 <Item Amount="70" TypeId="Ingot" SubtypeId="Iron" />
                 <Item Amount="20" TypeId="Ingot" SubtypeId="Nickel" />
@@ -44,6 +45,7 @@
             </Id>
             <DisplayName>Hornet Tiny Swarm Missile (Gen 1, E1)</DisplayName>
             <Icon>Textures\GUI\Icons\Ammo\MW_Hornet_TMsl_G1_E1_Ammo.dds</Icon>
+            <Public>false</Public>
             <Prerequisites>
                 <Item Amount="8" TypeId="Ingot" SubtypeId="Iron" />
                 <Item Amount="2" TypeId="Ingot" SubtypeId="Nickel" />
@@ -81,7 +83,7 @@
             <Prerequisites>
                 <Item Amount="2" TypeId="Ingot" SubtypeId="Iron" />
                 <Item Amount="1" TypeId="Ingot" SubtypeId="Nickel" />
-                <Item Amount="0.2" TypeId="Ingot" SubtypeId="Magnesium" />
+                <Item Amount="0.1" TypeId="Ingot" SubtypeId="Magnesium" />
             </Prerequisites>
             <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Rattler_SRep_G2_E1_SG_AmmoMag" />
             <BaseProductionTimeInSeconds>2</BaseProductionTimeInSeconds>
@@ -94,6 +96,7 @@
             </Id>
             <DisplayName>Hammer Tiny Artillery Shell (Gen 1, E1)</DisplayName>
             <Icon>Textures\GUI\Icons\Ammo\MW_Hammer_TArt_G1_E1_Ammo.dds</Icon>
+            <Public>false</Public>
             <Prerequisites>
                 <Item Amount="140" TypeId="Ingot" SubtypeId="Iron" />
                 <Item Amount="40" TypeId="Ingot" SubtypeId="Nickel" />
@@ -115,7 +118,7 @@
                 <Item Amount="20" TypeId="Ingot" SubtypeId="Iron" />
                 <Item Amount="5" TypeId="Ingot" SubtypeId="Nickel" />
                 <Item Amount="1" TypeId="Ingot" SubtypeId="Cobalt" />
-                <Item Amount="5" TypeId="Ingot" SubtypeId="Magnesium" />
+                <Item Amount="1" TypeId="Ingot" SubtypeId="Magnesium" />
             </Prerequisites>
             <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Anvil_TCan_G2_E1_AmmoMag" />
             <BaseProductionTimeInSeconds>8</BaseProductionTimeInSeconds>
@@ -150,7 +153,7 @@
                 <Item Amount="35" TypeId="Ingot" SubtypeId="Iron" />
                 <Item Amount="10" TypeId="Ingot" SubtypeId="Nickel" />
                 <Item Amount="3" TypeId="Ingot" SubtypeId="Cobalt" />
-                <Item Amount="8" TypeId="Ingot" SubtypeId="Magnesium" />
+                <Item Amount="6" TypeId="Ingot" SubtypeId="Magnesium" />
             </Prerequisites>
             <Result Amount="1" TypeId="AmmoMagazine" SubtypeId="MW_Anvil_SCan_G2_E1_AmmoMag" />
             <BaseProductionTimeInSeconds>12</BaseProductionTimeInSeconds>

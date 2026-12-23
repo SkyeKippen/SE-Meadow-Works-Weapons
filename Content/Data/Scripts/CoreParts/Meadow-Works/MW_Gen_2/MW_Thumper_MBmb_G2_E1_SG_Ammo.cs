@@ -210,8 +210,8 @@ namespace Scripts
                 ByBlockHit = new ByBlockHitDef
                 {
                     Enable = true,
-                    Radius = 5f, // Meters
-                    Damage = 12000f,
+                    Radius = 6f, // Meters
+                    Damage = 25000f,
                     Depth = 4f, // Max depth of AOE effect, in meters. 0=disabled, and AOE effect will reach to a depth of the radius value
                     MaxAbsorb = 64000f, // Soft cutoff for damage (total, against shields or grids), except for pooled falloff.  If pooled falloff, limits max damage per block.
                     Falloff = InvCurve, // Options:
@@ -222,7 +222,7 @@ namespace Scripts
                     // Squeeze does little damage to the middle, but rapidly increases damage toward max radius
                     // Pooled damage behaves in a pooled manner that once exhausted damage ceases.
                     // Exponential drops off exponentially.  Does not scale to max radius
-                    Shape = Diamond, // Round or Diamond shape.  Diamond is more performance friendly.
+                    Shape = Round, // Round or Diamond shape.  Diamond is more performance friendly.
                 },
                 EndOfLife = new EndOfLifeDef
                 {

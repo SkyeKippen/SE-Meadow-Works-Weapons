@@ -9,6 +9,7 @@
 			<DisplayName>Hornet Tiny Missile (Gen 1, E1)</DisplayName>
 			<Description>Optional Text Here</Description>
 			<Icon>Textures\GUI\Icons\Cubes\MW_Hornet_TMsl_G1_E1.dds</Icon>
+			<Public>false</Public>
 			<CubeSize>Large</CubeSize>
 			<BlockTopology>TriangleMesh</BlockTopology>
 			<Size x="1" y="1" z="1"/>
