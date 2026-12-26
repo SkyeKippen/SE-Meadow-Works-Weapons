@@ -233,7 +233,7 @@
             <Category>SHOT</Category>
             <MaxDistance>200</MaxDistance>
             <PreventSynchronization>0</PreventSynchronization>
-            <Volume>1.0</Volume>
+            <Volume>0.5</Volume>
             <Waves>
                 <Wave Type="D3">
                     <Start>Audio\MW_Scrapper_SRep_G2_E1_Shoot.wav</Start> <!-- mix of the Anvil S2 boom and the Rattler crack, cut to 0.9 s for 240 RPM -->
